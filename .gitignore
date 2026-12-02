@@ -1,0 +1,30 @@
+# STM32CubeIDE / GCC build artifacts & workspace metadata
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+.settings/
+.metadata/
+*.launch
+
+# KiCad local state, caches & backup files
+*-backups/
+.history/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*.lck
+*.bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+

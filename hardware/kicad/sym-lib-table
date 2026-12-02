@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "KH-TYPE-C-16P") (type "KiCad") (uri "${KIPRJMOD}/Custom_Libraries/KH-TYPE-C-16P.kicad_sym") (options "") (descr ""))
+)
